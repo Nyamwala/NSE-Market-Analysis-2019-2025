@@ -6,23 +6,20 @@ This project is an end-to-end data analytics capstone evaluating market resilien
 
 ## 🚀 Key Functionalities & Roles
 
-1. Multi-Year Data Harmonization
-   * Role: Standardizes 7 years of daily trading records and official sector mapping tables into a unified analytical pipeline.
-
-2. Risk-Adjusted Return Profiling
+1. Risk-Adjusted Return Profiling
    * Role: Computes Compound Annual Growth Rates (CAGR) and annualized volatility to rank top-performing wealth generators across sectors.
 
-3. Macro-Shock Drawdown Analysis
+2. Macro-Shock Drawdown Analysis
    * Role: Measures peak-to-trough price crashes and recovery timelines during COVID-19 and election cycles.
 
-4. Liquidity & Thin-Trading Audit
+3. Liquidity & Thin-Trading Audit
    * Role: Tracks daily turnover and zero-volume ratios to isolate liquid blue-chips from illiquid trap stocks.
 
-5. Intraday Price Spread Tracking
+4. Intraday Price Spread Tracking
    * Role: Evaluates daily high-low price ranges to assess market efficiency and volatility spikes.
 
-6. Market Index Benchmarking
-   * Role: Compares individual stock performance against `^NASI` and `^N20I` indices to determine market correlation.
+5. Market Index Benchmarking
+   * Role: Compares individual stock performance to determine market correlation.
 
 ## 🛠️ Tech Stack & Tools
 * Python & Pandas:* structure, and manipulate over 121,000 rows of financial time-series data.
