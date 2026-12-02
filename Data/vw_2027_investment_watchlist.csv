@@ -1,0 +1,83 @@
+Name,Sector,Playbook_Bucket,Resilience_Score,Fragility_Score,Latest_Price_KES,Avg_Daily_Turnover_KES,Zero_Vol_Share_Pct,Elec22_Ret_Pct,Macro23_Ret_Pct,GenZ24_Ret_Pct,Avg_Shock_CAR_Pct,Avg_Shock_Ulcer
+Kapchorua Tea Kenya Plc,Agricultural,Avoid / High Fragility Risk,1.878,-1.409,232,98941.89,46.7,20.42,90.26,-4.06,27.51,9.14
+Kenya Airways Plc,Commercial and Services,Avoid / High Fragility Risk,1.363,-1.006,3.74,310872.44,65.78,0,0,0,20.13,7.74
+Williamson Tea Kenya Plc,Agricultural,Favor / Shock-Resilient Candidate,1.276,-0.992,195,455287.38,17.84,29.08,25.27,-14.8,20.49,10.16
+Sameer Africa Plc,Commercial and Services,Favor / Shock-Resilient Candidate,1.159,-0.96,15,102911.83,12.19,10.04,9.81,3.12,24.25,12.81
+Bamburi Cement Ltd,Construction and Allied,Favor / Shock-Resilient Candidate,1.012,-0.731,47.2,8173792.69,14.9,3.89,45.09,78.98,12.11,12.54
+Kenya Power and Lighting Company Plc,Energy and Petroleum,Favor / Shock-Resilient Candidate,0.834,-0.736,13.7,3217859.71,0,24,-0.68,21.56,10.55,9.64
+ABSA NewGold ETF,Exchange Traded Funds,Avoid / High Fragility Risk,0.827,-0.713,4910,1218541.38,90.52,-11.32,16.6,0.68,8.85,2.55
+Carbacid Investments Plc,Manufacturing and Allied,Favor / Shock-Resilient Candidate,0.78,-0.859,27.8,782227.47,3.12,9.7,15.56,-3.41,7.37,4.97
+Kenya Orchards Ltd,Unclassified,Avoid / High Fragility Risk,0.748,-0.766,70,23685.42,96.17,0,30,0,7.82,0.46
+CIC Insurance Group Ltd,Insurance,Selective / Neutral,0.72,-0.735,4.64,429981.86,0,1.02,23.53,-11.84,8.19,7.3
+East African Cables Plc,Construction and Allied,Selective / Neutral,0.667,-0.667,1,38186.42,6.71,8.82,-8.25,-13,12.16,9.1
+Kenya Electricity Generating Company Plc,Energy and Petroleum,Liquid Core / Watch Volatility,0.647,-0.717,10.25,3685271.04,0.06,-3.98,-2.95,9.44,5.16,6.32
+East African Portland Cement Ltd,Construction and Allied,Avoid / High Fragility Risk,0.638,-0.438,59.5,35756.43,43.23,1.28,21.43,10.14,14.05,12.31
+Eveready East Africa Ltd,Commercial and Services,Selective / Neutral,0.624,-0.469,1.37,21268.4,1.3,-15,67.95,-15,16.77,17.73
+I & M Holdings Plc,Banking,Liquid Core / Watch Volatility,0.619,-0.643,43.9,3291845.21,4.12,-5.29,0,8.09,7.84,7.25
+Uchumi Supermarket Plc,Commercial and Services,Selective / Neutral,0.566,-0.74,0.36,35232.2,1.06,35,0,-18.18,16.01,12.5
+Home Afrika Ltd,Investment,Selective / Neutral,0.532,-0.673,1.13,88287.65,0.35,0,0,6.06,12.4,10.31
+Kakuzi Plc,Agricultural,Avoid / High Fragility Risk,0.473,-0.272,412.75,232963.56,72.26,4.48,-9.07,-5,7.42,8.87
+Standard Chartered Bank Kenya Ltd,Banking,Liquid Core / Watch Volatility,0.47,-0.573,303,7188945.03,0.29,11.72,8.92,7.72,2.21,6.59
+National Bank of Kenya Ltd,Unclassified,Avoid / High Fragility Risk,0.454,-0.536,4.12,13020.08,88.86,0,0,0,1.47,0
+KPLC-P4,Energy and Petroleum,Avoid / High Fragility Risk,0.438,-0.485,4.51,53.76,99.23,0,0,0,1.47,0
+Kurwitu Ventures Ltd,Investment,Avoid / High Fragility Risk,0.427,-0.481,1500,441.7,99.94,0,0,0,1.47,0
+ARM Cement Plc,Construction and Allied,Avoid / High Fragility Risk,0.427,-0.481,5.55,0,100,0,0,0,1.47,0
+KPLC-P7,Energy and Petroleum,Avoid / High Fragility Risk,0.427,-0.481,6,0.35,99.94,0,0,0,1.47,0
+Deacons (East Africa) Plc,Commercial and Services,Avoid / High Fragility Risk,0.427,-0.481,0.45,0,100,0,0,0,1.47,0
+Laptrust Imara Income-REIT,Real Estate Investment Trusts,Avoid / High Fragility Risk,0.408,-0.467,20,5426359.69,98.14,NULL,0,0,0.54,0
+Longhorn Publishers Plc,Commercial and Services,Selective / Neutral,0.402,-0.463,2.9,62302.99,11.31,8.41,3.6,-3.75,10.42,10.8
+Mumias Sugar Company Ltd,Manufacturing and Allied,Avoid / High Fragility Risk,0.391,-0.507,0.27,15751.89,83.68,0,0,0,-0.75,0
+Homeboyz Entertainment Plc,Commercial and Services,Avoid / High Fragility Risk,0.36,-0.428,4.66,63279.45,99.68,0,0,0,-0.75,0
+NCBA Group Plc,Banking,Liquid Core / Watch Volatility,0.343,-0.351,88,5987182.39,0.12,21.86,5.07,2.5,1.34,10.18
+Britam Holdings Plc,Insurance,Liquid Core / Watch Volatility,0.287,-0.226,8.66,1941667.67,0.06,-13.35,20.38,-4.5,3.94,12.44
+NSE Bonds Index,Indices,Avoid / High Fragility Risk,0.273,-0.26,1175.76,0,100,NULL,NULL,-1.48,1.13,2.89
+Umeme Ltd,Energy and Petroleum,Selective / Neutral,0.207,-0.159,7.94,761513.59,13.37,-7.25,0,3.17,2.61,11.67
+Shri Krishana Overseas Plc,Manufacturing and Allied,Selective / Neutral,0.155,-0.192,7.46,721209.55,0,NULL,NULL,NULL,NULL,NULL
+HFCK-R,Unclassified,Selective / Neutral,0.155,-0.192,0.01,60337.53,0,NULL,NULL,NULL,NULL,NULL
+Limuru Tea Plc,Agricultural,Avoid / High Fragility Risk,0.134,0.012,385,105923.09,89.63,18.31,-5,-3.95,1.39,8.29
+Satrix MSCI World Feeder ETF,Exchange Traded Funds,Selective / Neutral,0.122,-0.128,855,591103.05,13.11,NULL,NULL,NULL,NULL,NULL
+Centum Investment Company Plc,Investment,Liquid Core / Watch Volatility,0.107,-0.282,14.6,2491143.39,0.06,-16.77,-2.54,3.28,-3.25,7.11
+TPS Eastern Africa (Serena) Ltd,Commercial and Services,Selective / Neutral,0.106,0.036,16.3,154822.08,27.09,37.93,-20.34,-7.24,4.87,14.37
+BOC Kenya Plc,Manufacturing and Allied,Avoid / High Fragility Risk,0.104,0.006,130.75,256523.27,55.83,12.33,6.33,-11.63,1.83,10.66
+ABSA Bank Kenya Plc,Banking,Liquid Core / Watch Volatility,0.1,-0.212,23,7742544.88,0.12,9.22,7.94,4.38,-4.29,9.06
+TotalEnergies Marketing Kenya Plc,Energy and Petroleum,Selective / Neutral,0.019,-0.052,46.4,233194.68,6.24,2.82,-14.39,-10.64,0.78,11.22
+Sasini Plc,Agricultural,Selective / Neutral,-0.02,-0.058,18.55,341590.86,9.78,2.44,-27.87,-6.58,-1.24,10.17
+HF Group Ltd,Banking,Selective / Neutral,-0.031,0.033,10.65,1256226.43,0.59,-3.49,2.42,-10.89,-0.34,13.03
+KenolKobil Ltd,Unclassified,Avoid / High Fragility Risk,-0.049,0.215,22,2275667.89,82.74,NULL,NULL,NULL,NULL,NULL
+Africa Mega Agricorp Plc,Manufacturing and Allied,Avoid / High Fragility Risk,-0.051,0.219,59.75,1947.11,83.65,NULL,NULL,NULL,NULL,NULL
+BK Group Plc,Banking,Avoid / High Fragility Risk,-0.066,0.044,42.8,2036280.41,45.94,-5.9,5.8,-7.06,-0.61,9.14
+Co-operative Bank of Kenya Ltd,Banking,Liquid Core / Watch Volatility,-0.09,-0.061,21.1,8933891.33,0,9.26,-12.6,-0.73,-6.06,9.18
+NSE Banking Sector Index,Indices,Avoid / High Fragility Risk,-0.091,0.3,152.1,0,100,NULL,NULL,NULL,NULL,NULL
+Liberty Kenya Holdings Ltd,Insurance,Selective / Neutral,-0.129,0.089,10.75,923679.8,12.9,5.95,-10.26,-8.3,0.25,13.5
+Eaagads Ltd,Agricultural,Avoid / High Fragility Risk,-0.13,0.07,20.4,15662.95,50,-18.22,-1.67,-13.7,-1.18,9.28
+Olympia Capital Holdings Ltd,Investment,Selective / Neutral,-0.175,0.044,7.82,30516.22,25.85,23.88,12.45,-20.59,9.22,17.88
+Stanbic Holdings Plc,Banking,Liquid Core / Watch Volatility,-0.178,0.158,196,6422378.21,13.78,-8.11,-5.38,8.86,-4.08,12.21
+Crown Paints Kenya Plc,Construction and Allied,Selective / Neutral,-0.179,0.16,50.25,113223.98,35.92,8.13,-12.2,-10.11,-2.75,10.61
+Standard Group Plc,Commercial and Services,Selective / Neutral,-0.184,0.143,6.08,10777.08,37.16,-22.31,-11.09,-3.32,-0.34,12.52
+East African Breweries Ltd,Manufacturing and Allied,Liquid Core / Watch Volatility,-0.219,0.182,231.75,32860024.55,0.24,19.46,-26.76,-2.25,-5.36,13.15
+NSE 10-Share Index,Indices,Avoid / High Fragility Risk,-0.223,0.231,1910.77,0,100,NULL,-7.87,-7.05,-5.5,6.17
+Car and General (K) Ltd,Automobiles and Accessories,Avoid / High Fragility Risk,-0.357,0.443,54.25,46124.36,44.76,4.49,-18.29,-8.7,-1.43,14.88
+Safaricom Plc,Telecommunication,Liquid Core / Watch Volatility,-0.372,0.334,30.25,204997822.5,0,-3.46,-18.48,-19.44,-6.75,14.17
+Unga Group Ltd,Manufacturing and Allied,Avoid / High Fragility Risk,-0.431,0.49,24.65,35022.8,47.41,0,-27.39,-6.74,-3.69,14.44
+NSE 20-Share Index,Indices,Avoid / High Fragility Risk,-0.439,0.472,3116.69,0,100,-0.48,-3.53,-2.57,-9.27,8.46
+Flame Tree Group Holdings Ltd,Manufacturing and Allied,Selective / Neutral,-0.464,0.323,1.74,33107.8,7.42,-5.56,-5.65,-20.31,1.48,16.28
+Nairobi Business Ventures Ltd,Commercial and Services,Selective / Neutral,-0.505,0.312,1.55,240530.62,12.43,-5.37,-9.47,-9.95,0.3,15.76
+British American Tobacco Kenya Plc,Manufacturing and Allied,Liquid Core / Watch Volatility,-0.516,0.402,449.75,15249115.81,9.54,3.12,-12.82,-4.13,-11.28,12.36
+WPP ScanGroup Plc,Commercial and Services,Selective / Neutral,-0.581,0.42,2.8,695028.75,1.47,-3.09,-25.67,-18.33,-6.95,12.4
+Nairobi Securities Exchange Plc,Investment Services,Selective / Neutral,-0.604,0.413,16.25,582317.92,0.18,-15.22,-4.67,-6,-12.21,11.72
+Zamara Kenya Equity Index (KES),Indices,Avoid / High Fragility Risk,-0.611,0.699,3957.32,0,100,7.32,-17.03,-6.15,-10.57,11.17
+Equity Group Holdings Plc,Banking,Liquid Core / Watch Volatility,-0.625,0.557,66.25,75414173.18,0,2.64,-19.08,-5.74,-11.01,15.1
+NSE 25-Share Index,Indices,Avoid / High Fragility Risk,-0.627,0.675,4998.39,0,100,2.32,-14.83,-5.02,-12.02,10.24
+NSE All-Share Index,Indices,Avoid / High Fragility Risk,-0.627,0.678,188.29,0,100,0.11,-14.37,-8.24,-12.19,10.31
+Jubilee Holdings Ltd,Insurance,Selective / Neutral,-0.705,0.557,320,1814014.18,20.61,-13.53,1.67,-17.78,-14.23,11.81
+FTSE NSE Kenya 25 Index,Unclassified,Avoid / High Fragility Risk,-0.728,0.981,224.4,0,100,NULL,NULL,NULL,-4.49,16.12
+Diamond Trust Bank Kenya Ltd,Banking,Liquid Core / Watch Volatility,-0.765,0.566,105,4592760.84,3.36,-10.75,-16.37,-1.95,-15.67,12.28
+Zamara Kenya Equity Index (USD),Indices,Avoid / High Fragility Risk,-0.97,1.025,2638.22,0,100,3.34,-26.17,-4.7,-16.31,12.81
+Sanlam Kenya Plc,Insurance,Selective / Neutral,-1.003,0.817,9,64223.57,29.03,-38.71,-15,3.5,-13.07,14.41
+FTSE NSE Kenya 15 Index,Unclassified,Avoid / High Fragility Risk,-1.039,1.28,209.5,0,100,NULL,NULL,NULL,-9.11,17.96
+Express Kenya Plc,Commercial and Services,Avoid / High Fragility Risk,-1.08,0.76,6.9,12928.03,47.41,-21.05,-15.11,25,-10.79,14.86
+KCB Group Plc,Banking,Avoid / High Fragility Risk,-1.165,1.077,61.5,57951279.95,0,-0.92,-39.94,-10.06,-18.93,18.33
+Kenya Re-Insurance Corporation Ltd,Insurance,Avoid / High Fragility Risk,-1.226,1.189,3,2329377.48,0,-6.76,-7.45,-52.5,-17.61,20.12
+Nation Media Group Plc,Commercial and Services,Avoid / High Fragility Risk,-1.48,1.378,13.5,1231204.65,0.88,-17.5,22.32,-27.25,-24.1,20.26
+Stanlib Fahari Income-REIT,Unclassified,Avoid / High Fragility Risk,-1.589,1.587,5.56,225501.1,2.69,NULL,NULL,NULL,-19.95,23.86
+Trans-Century Plc,Investment,Avoid / High Fragility Risk,-1.782,1.709,0.71,84724.59,14.55,16.83,-48.98,-42.11,-19.21,25.68

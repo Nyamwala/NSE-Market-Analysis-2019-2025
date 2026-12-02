@@ -11,8 +11,7 @@
 3. What insights did you or do you want to discover? / What Solutions do you want to offer?
 
 ## Kenya Stock Market Dashboard
-
-The 4 dimensions of market performance
+4 research questions on NSE market perfomance
 
 1. **Risk-Adjusted Returns – Which sectors delivered the strongest and steadiest returns relative to their risk from 2019 to 2025?**
 - What is Measured: Resilience score, fragility score, shock cumulative abnormal return (Avg_Shock_CAR_Pct), drawdown pain (Avg_Shock_Ulcer) and monthly/annual sector returns.
